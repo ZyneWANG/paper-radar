@@ -1,0 +1,555 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;padding:30px;background:#eef1f5;">
+<table width="860" align="center" cellpadding="0" cellspacing="0"
+       style="max-width:860px;background:#ffffff;border-radius:14px;overflow:hidden;">
+  <tr><td style="background:#14345c;padding:22px 26px;">
+    <div style="font:bold 21px 'Microsoft YaHei',Arial;color:#fff;">论文雷达 · AI×叙事×非遗 归档</div>
+    <div style="font:13px Arial;color:#cdd9ec;padding-top:8px;">
+      2026-11-16 · 精选 11 篇 · <a style="color:#cdd9ec" href="../index.html">&#8592; 返回归档首页</a></div>
+  </td></tr>
+  <tr><td style="height:16px;"></td></tr>
+  
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">MemRole：让角色扮演智能体基于长期记忆做出一致决策</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">MemRole: From Memories to Decisions for Long-Horizon Reasoning in Role-Playing Agents</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Mengting Li、Xilong Cheng、Zhihao Xiao 等 · arXiv · 2026-11-01</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.8</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">论文提出MemRole框架，把角色扮演智能体的“记忆到决策”过程显式化：先理解情境、再激活相关记忆、最后规划回应策略，使角色在长叙事中做出符合人设的决定，而不只是模仿说话风格。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">LLM-based role-playing agents are fluent at imitating a character&#x27;s style, yet struggle to make role-consistent decisions over long narrative horizons. Such decisions are shaped by experiences spanning many prior scenes, which are often partial and may point in different directions. Existing methods inject cross-scene memories as context, but do not reason about how past events shape a character&#x27;s current motivations and behavior. We propose MemRole, a framework that makes this memory-to-decision process explicit. It introduces Long-Horizon Memory Thinking (LHMT), a reasoning schema that decomposes hidden reasoning into context understanding, memory activation, and response strategy planning, trained on a novel-derived dataset whose character-grounded, timeline-constrained memory pools limit each character to what it could plausibly know at the current narrative point. Beyond supervised fine-tuning, we propose Self-Refining On-Policy Self-Distillation (SR-OPSD): the model critiques its own rollouts against the reference under a data-driven rubric, and a critique-conditioned teacher view of the same model distills token-level guidance back into the policy. MemRole-32B improves over its backbone by 15.2 points on memory-grounded role-playing, performs on par with frontier LLMs such as GPT-5.4, and achieves the best character-motivation recognition accuracy on CroSS-MR.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">直接命中AI×角色扮演叙事，解决长程角色一致性问题，对叙事型NPC设计有实质贡献。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">做非遗故事中的历史人物或传承人角色时，可用这种记忆激活机制让角色在多幕剧情中保持性格与文化立场一致，避免AI角色“出戏”或文化失真。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="http://arxiv.org/abs/2611.01778v1" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://arxiv.org/pdf/2611.01778v1" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">Megabike：自治人机制度的多智能体模拟与严肃游戏</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">A Simulation Testbed for Self-Governing Human-Machine Institutions</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Callum Berger、Jeremy Pitt、Stefan Sarkadi · arXiv · 2026-10-27</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.5</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">论文构建了一个多智能体模拟器和严肃游戏，让人类与AI骑手共乘“巨型单车”，在共享资源管理、合作生存和宪制选择等相互关联的场景中协商规则，用来研究人机混合群体能否自我治理。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">AI agents no longer act alone: they cooperate, coordinate and compete within and between groups, increasingly alongside humans who are in, on or out of ``the loop&#x27;&#x27;. Whether such mixed groups can govern themselves is an open question about machine behaviour and human-computer interaction that needs a testbed for hybrid institutions. We present Megabike, a multi-agent simulator and serious game with interdependent arenas for common-pool resource management, cooperative survival and constitutional choice. Riders sharing a megabike must agree their arrangements for steering, pedalling and distributing resources, and their political regime, while negotiating with rival bikes and avoiding an existential threat. Every rule is enforced by the simulator, every action is logged, and any seat can be taken by a human or a machine, so governance can be studied under well-defined metrics. We demonstrate Megabike with forty sessions in which language-model riders with cooperative, lazy, subversive or opposing dispositions chose regimes, elected leaders and expelled one another. The results show that different combinations of agent archetypes could produce unexpected and counterproductive outcomes. We conclude with extensions for systematic experiments mixing human and computational agents.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">把多智能体模拟做成严肃游戏来研究人机协作与制度设计，方法新颖，与游戏化叙事和AI智能体交叉。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其“多智能体+严肃游戏+协商机制”的框架，可启发设计非遗社区协作类游戏，让玩家与AI角色共同协商传统技艺的传承规则，把文化治理议题游戏化。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="http://arxiv.org/abs/2610.36989v2" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://arxiv.org/pdf/2610.36989v2" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">视觉与听觉呈现方式如何影响虚拟文化遗产体验的学习与情绪</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">The effects of visual and auditory presentation styles on learning outcomes and emotional responses in virtual cultural heritage experiences</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Shitong Hu、Ren Liu · Frontiers in Psychology · 2026-11-12</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.8</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">论文用2×2×2实验让72名学生在VR中观看三星堆青铜器讲解，比较写实vs风格化视觉、标准vs情感语音、有无环境音对参与度、情绪和学习效果的影响，为视听组合设计提供依据。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">Virtual reality (VR) is increasingly used to present and teach cultural heritage. However, systematic guidance for designing combinations of visual and auditory elements remains limited, and potential interactions between these modalities across different dimensions of user experience have often been overlooked. To address this gap, we conducted a 2 × 2 × 2 within-subjects experiment examining visual style (Realistic 3D vs. Stylized 3D), voice type (Standard Voice vs. Emotional Voice), and ambient background soundscape (Absent vs. Present). Seventy-two university students experienced narrated VR presentations of Sanxingdui bronze artifacts through a head-mounted display. User engagement, perceived presence, emotional responses, and immediate cultural knowledge acquisition were assessed. The results revealed outcome-specific differences across audiovisual presentation factors. Realistic 3D was associated with higher perceived presence and Dominance, whereas Stylized 3D was associated with higher Valence and immediate learning scores. Emotional Voice was associated with higher perceived presence, Valence, and Arousal. Background Soundscape was associated with higher engagement, perceived presence, and Arousal but lower immediate learning scores. No significant interactions were observed for engagement, whereas perceived presence, emotional responses, and learning outcomes exhibited significant two-way interactions. A significant three-way interaction was also observed for immediate learning. Under Stylized 3D, Emotional Voice was associated with higher immediate learning scores than Standard Voice in both soundscape conditions. Under Realistic 3D, the voice-type difference was not significant without Background Soundscape, whereas Standard Voice was associated with higher scores when Background Soundscape was present. These findings highlight the outcome-specific relationships among audiovisual presentation factors and provide preliminary guidance for configuring sensory elements according to the experiential and educational objectives of VR cultural heritage applications.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">直接研究虚拟文化遗产体验的多模态设计，实验严谨，对非遗数字化展示有直接指导意义。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其视听组合的实验结论可直接用于设计非遗VR/游戏化展示：例如情感语音配风格化视觉是否更能唤起文化共鸣，为你的交互叙事呈现方式提供实证依据。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.3389/fpsyg.2026.1927093" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1927093/pdf" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">梦蝶：为户外公共混合现实展览配置具身对话式导览</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">Dream-Butterfly: Configuring Embodied Conversational Guidance for Public Outdoor Mixed Reality Exhibitions</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Dongyijie Primo Pan、Shuyue Li、Yawei Zhao 等 · ACM Symposium on Virtual Reality Software and Technology (VRST) · 2026-11-14</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">4.0</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">作者在校园尺度的户外MR展览中实地部署了一个轻量非人形具身对话导览“梦蝶”，观众可主动召唤，它会回到手部相对的对话位置，并借助检索增强生成，只针对当前所见作品作答。研究还讨论了导览与现场工作人员分工的“混合导览生态”，工作人员仍负责安全、寻路与应急。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">Public outdoor mixed reality (MR) exhibitions make guidance a spatial interaction problem: visitors need timely explanations while roaming open sites, attending to virtual artworks, hazards, bystanders, and route choices. We present Dream-Butterfly, a field-deployed embodied conversational guide for campus-scale outdoor MR exhibitions. Visitors explicitly summon the lightweight non-humanoid guide; it returns visibly to a hand-relative dialogue position and answers using retrieval-augmented responses scoped by the MR runtime to the artwork currently encountered. Within the resulting mixed guidance ecology, staff remain accountable for safety, wayfinding, device support, and contingencies. Dream-Butterfly was deployed with over 30 spatially anchored artworks across a 26,000 m2 campus site, which we use as a stress case for public MR guidance under walking, field-of-view limits, route choice, bystander exposure, and safety constraints. In an in-the-wild study with 24 visitors, we compared two role arrangements: agent-default, where the embodied guide served as the default channel for artwork interpretation, and docent-default, where staff provided primary narration while the agent remained optional. Agent-default guidance was associated with more available, visitor-timed explanations, higher immersion/engagement, and stronger hedonic quality, while increasing visitors’ self-curation burden around pacing, attention management, and question formulation. We argue that making interpretation available at visitors’ chosen moments improves the timing of explanation in outdoor MR and shifts more work to visitors: deciding when to stop, what to ask, how deeply to engage, and when to move on.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">VRST发表的实地部署研究，把具身对话智能体、空间交互与文化遗产式展览结合，实证扎实。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其“检索增强+场景限定”的对话智能体设计可直接迁移到非遗展馆或街区导览；非人形具身角色与人类工作人员的职责分工，也为生成式AI在文化传播中的能动性边界与伦理讨论提供具体案例。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.1145/3822517.3848728" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://doi.org/10.1145/3822517.3848728" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">“你我之间有连接”：用社交虚拟现实探索文化遗产中的人类价值</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">“There’s a connection between you and me”: exploring human values through social virtual reality for cultural heritage</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Sara Perry、Akrivi Katifori、Georgia Koutiva 等 · Frontiers in Virtual Reality · 2026-11-13</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.8</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">作者把考古学对平等主义生活方式的解读转化为多用户沉浸式VR体验ÇVR的社交互动设计，考察协作式遗产VR能否帮助当代观众理解陌生的社会价值与复杂社会经济语境，并激发历史共情与关怀。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">To what extent can virtual reality (VR) for cultural heritage support contemporary audiences in exploring unfamiliar human values and complicated socio-economic contexts? While collaborative VR experiences are increasingly used to inform people about the past, their application to more speculative matters - e.g., alternative social values - to foster more varied outcomes, like historical empathy and care, is uncommon. This paper investigates how archaeological interpretations of egalitarian ways of living can be translated into social interaction design for heritage VR, and what impacts these interaction patterns have on participants. We present ÇVR, a multi-user immersive VR experience that prioritizes values-led engagement through collaboration, with the aim of supporting reflection beyond conventional educational outcomes. Seventeen pairs of collocated participants explore a reconstruction of a Neolithic heritage site and, through guided tasks and conversation, perform social practices suggesting egalitarian values, inspired by archaeological evidence. Our research finds that these interactions promote mutual support, perspective-taking, collaborative meaning-making, and affective engagement with both the people of the past and their present-day partners. We contribute a framework for operationalizing hypothesized human values through social interaction design in heritage VR, together with empirical insights into how collaborative interaction can support historical empathy, care, and reflective engagement with the past.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">Frontiers in VR的实证设计研究，把遗产阐释、社会互动设计与价值教育结合，思路新颖。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其“把考古阐释转译为多人互动机制”的方法，可直接启发你设计非遗中的协作式游戏化叙事；对共情与价值传递效果的讨论，也呼应你对本真性与文化阐释伦理的关注。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.3389/frvir.2026.1901140" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1901140/pdf" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">电影世界：用大模型与3D场景生成做电影增强的生成式增强现实</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Keiichi Ihara、DaeHo Lee、Manato Abe 等 · ACM Symposium on User Interface Software and Technology (UIST) · 2026-10-31</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●●<span style="color:#d7dce3;"></span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">5/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">4.2</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">CinemaWorld用多模态大模型从2D电影中提取关键特征，再用生成式AI生成动态3D内容，并空间化地叠加到观众真实环境中（Meta Quest 3）。作者先通过八名电影专业学生的启发研究确定粒子特效、环绕物体、纹理叠加等增强类型。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">We introduce CinemaWorld, a generative augmented reality system that augments the viewer’s physical surroundings with automatically generated mixed reality 3D content extracted from and synchronized with 2D movie scenes. Our system preprocesses films to extract key features using multimodal large language models (LLMs), generates dynamic 3D augmentations with generative AI, and embeds them spatially into the viewer’s physical environment on the Meta Quest 3. To identify key augmentation techniques for CinemaWorld, we conducted an elicitation study with eight film students, which led us to identify several key augmentation types, including particle effects, surrounding objects, textural overlays, character-driven augmentation, and lighting effects. We evaluated our system through a technical evaluation (N=100 video clips), a user evaluation (comparison study: N=12 and in-the-wild study: N=8), and expert interviews with film creators (N=8). Results indicate that CinemaWorld enhances immersion and enjoyment, suggesting its potential to enrich the film-viewing experience.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">UIST论文，展示了大模型驱动的生成式AR叙事增强完整技术链路，创新性与完成度都高。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其“从叙事内容中自动提取要素并生成空间化增强”的管线，可迁移为非遗故事在实景中的生成式AR再现；对增强类型的设计分类也有助于你思考游戏化叙事如何与物理空间结合。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.1145/3830398.3830520" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://doi.org/10.1145/3830398.3830520" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">不止于学习：理解博物馆中的游戏化体验</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">Beyond learning: understanding playful experiences in museums</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Xuewen Yang · Research Square · 2026-11-09</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.8</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">用游戏化体验量表（PES）调查中英两国两家博物馆239名成年观众在五件数字展项前的体验，发现「创造与智识探索」是最稳定的体验维度，社交连接次之，并存在跨文化差异。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">Abstract Play is increasingly recognised within museums, yet limited research has examined how adult visitors experience playfulness as a multidimensional and momentary state. This study applies the Playful Experience Scale (PES) to investigate playful experiences among 239 adult visitors interacting with five digital exhibits at two museums in the UK and China. The study examines variations in 23 playful experience items across exhibits, their relationships with playful personality traits measured by the Adult Playfulness Trait Scale (APTS), and cross-cultural differences. Results reveal that Creative &amp; Intellectual Pursuits emerged as the most consistent strength, and Social Connections remained the weakest. Significant relationships indicate that visitors with stronger playful traits tend to report stronger playful experiences across twelve items. Cross-cultural comparisons revealed differences in Uninhibitedness and Spontaneity, as well as Fun, Creative &amp; Intellectual Pursuits, and Mastery &amp; Achievement, while Sensory &amp; Physical Engagement and Social Connections showed no significant differences. The study further offers practical implications for designing playful experiences for museums and other cultural organisations.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">直接研究博物馆数字展项中的游戏化体验及其跨文化差异，与游戏化×遗产高度契合，方法扎实。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其PES量表与跨文化比较设计，可直接用于评估你设计的非遗数字互动展项的游戏化体验质量，并提醒注意中外观众差异。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.21203/rs.3.rs-10883744/v1" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://www.researchsquare.com/article/rs-10883744/latest.pdf" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">Vibe Coding XR：用XR Blocks和Gemini加速AI+XR原型开发</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">Vibe Coding XR: Accelerating AI + XR Prototyping with XR Blocks and Gemini</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Ruofei Du、Benjamin Hersh、David Li 等 · ACM Symposium on Virtual Reality Software and Technology (VRST) · 2026-11-14</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●●<span style="color:#d7dce3;"></span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">5/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●●<span style="color:#d7dce3;"></span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">5/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">4.2</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">提出开源、面向大模型的WebXR框架XR Blocks，通过语义化「现实模型」让LLM能直接理解和生成空间计算原型，解决传统引擎层级对LLM不友好的问题，从而加速AI+XR体验的意图驱动式开发。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">While large language models (LLMs) have accelerated traditional software development through intent-driven “vibe coding”, prototyping intelligent Extended Reality (XR) experiences remains a major challenge. The fundamental barrier is not just the steep learning curve for human creators, but that low-level sensor APIs and complex game engine hierarchies are ill-suited for LLM reasoning, routinely exceeding context windows and inducing syntax hallucinations. To bridge this gap, we contribute XR Blocks, an open-source, LLM-native WebXR framework. Unlike traditional engines, XR Blocks introduces a semantic “Reality Model” that aligns spatial computing primitives (users, physical environments, and agents) with natural language, providing a robust, concise vocabulary optimized for generative AI. Building upon this foundation, we present Vibe Coding XR, an end-to-end prototyping workflow that leverages LLMs to translate high-level prompts (e.g., “create a dandelion that reacts to my hand”) directly into functional, physics-aware mixed-reality applications. To minimize the friction of on-device testing, the workflow introduces a seamless desktop “simulated reality” to headset deployment loop. Finally, we introduce vcxr60, a pilot dataset of 60 XR prompts paired with an automated evaluation pipeline. Our technical evaluation demonstrates high one-shot execution success, enabling practitioners to bypass low-level hurdles and rapidly move from “idea to reality.” Code and live demos are available at https://github.com/google/xrblocks and http://xrblocks.github.io/gem.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">VRST论文，直接探索LLM驱动XR原型共创，属生成式AI×交互创作的前沿工具，方法新颖。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其「用自然语言意图驱动生成沉浸式交互原型」的路径，可大幅降低你快速迭代非遗XR叙事原型的门槛，也提示如何让LLM理解文化场景语义。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.1145/3822517.3848668" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://doi.org/10.1145/3822517.3848668" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">IF:CARGO：让大模型当“语义编译器”的规则编程解谜游戏</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">IF:CARGO: LLM-Based Semantic Compilation for Al-Native Rule Programming Games</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Ting-Chen Hsu、Lianye Zhang、Jiangxu Lin 等 · Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment · 2026-11-08</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.5</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">作者做了一款解谜游戏，玩家用自然语言写IF/THEN规则，大模型把规则翻译成受约束的命令交给游戏引擎执行，形成“表达—执行—观察—修改”的循环。24人试玩显示，玩家把AI互动理解为一种“语义调试”，并关注可控性与可调整性。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">This case study presents IF: CARGO, an experimental puzzle game that uses a large language model as a semantic compiler rather than an autonomous game-playing agent. Players author IF/THEN rules in natural language, which the model translates into a constrained command schema for deterministic validation and execution by the game engine. This architecture creates a playable loop of expression, execution, observation, and revision, framing AI interaction as semantic debugging. A mixed-methods playtest with 24 participants across eight levels examined player attempts, thinking time, perceived controllability, adjustability, and interpretations of the AI’s role. Results suggest that players generally understood the model as a translation intermediary and could revise their strategies through feedback, while periodic commands, multi-robot coordination, and rule-priority mechanics created greater cognitive and diagnostic demands. The study proposes a practical pattern for AI-native gameplay: constrain natural-language input, preserve player authorship, and ensure deterministic execution.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">把LLM定位为语义编译器而非自主智能体，是AI×游戏机制的有趣设计范式，且来自AIIDE。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">这种“玩家用自然语言创作规则、AI负责翻译执行”的共创循环，可直接迁移到非遗技艺规则的交互化表达（如把工序口诀转成可玩规则），并启发对AI角色边界与玩家能动性的设计思考。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.1609/aiide.v22i1.43603" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://arxiv.org/pdf/2608.12195" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">生成式AI在游戏化学习中的作用：关于学生动机的系统综述</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">Generative AI in Gamified Learning: A Systematic Literature Review on Student Motivation</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Muhamad Dody Firmansyah、Tiara Nur Athifa、Suwarno Liang 等 · Research in Education Technology and Multiculture · 2026-11-06</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.8</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">该综述按PRISMA流程纳入69篇论文，梳理生成式AI在有无游戏化情境下的应用，归纳出AI角色与角色扮演伙伴、LLM反馈等四类实现形式，并总结其对动机与参与度的影响。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">This Systematic Literature Review (SLR) synthesizes how Generative Artificial Intelligence (Generative AI) is implemented in learning environments, with and without gamification, and what studies report about students’ motivation and engagement. Following the PRISMA 2020 guidelines, structured searches in Scopus, IEEE Xplore, and ScienceDirect identified 792 records, and 116 full-text reports were assessed. Sixty-nine peer-reviewed journal articles were included: 21 on AI-supported gamified or game-based learning and 48 on Generative AI and motivation or engagement without gamification. In the gamified subset, four implementation forms appear (AI characters and role-play partners, LLM feedback and adaptive difficulty, AI-generated assessment items, and Generative AI as a game design tool), and all eight comparison studies reported higher or favorable motivation, engagement, or related outcomes. Across the whole corpus, two meta-analyses and one systematic review report positive overall effects of ChatGPT and Generative AI on engagement or motivation, with moderators and mixed emotional evidence. Individual studies are not uniformly positive: one found that videos outperformed a Generative AI assistant on knowledge gains and curiosity, one found no significant effect on behavioral engagement, and one found that Generative AI use may reduce active learning and motivation. The evidence is concentrated in higher education (48 of 69 articles) and in 2025 (52 of 69); the most frequently stated limitations are small or single-context samples (20 articles) and short interventions with novelty effects (12), and the most frequent recommendations are longer studies (18) and larger and more diverse samples (17). Future research should isolate the AI component&#x27;s contribution and test it over time. Keywords: Generative AI, Gamification, Gamified learning, Student motivation, Systematic review of literature.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">直接处在生成式AI×游戏化学习的交叉点，系统梳理了AI角色/角色扮演等与你的NPC兴趣高度契合的实现形态。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">其“AI角色与角色扮演伙伴”分类可作为设计非遗对话式NPC与游戏化叙事的框架起点，也提示需要关注动机效果的证据强度与伦理问题。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.61436/rietm/v5i4.pp420-436" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://imrecsjournal.com/journals/index.php/rietm/article/download/576/224" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+<tr><td style="padding:0 24px 16px 24px;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+         style="border:1px solid #e6e8ec;border-radius:10px;background:#fff;">
+    <tr><td style="padding:18px 20px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+        <td style="width:46px;vertical-align:top;">
+          <div style="width:46px;height:46px;border-radius:50%;background:#475569;color:#fff;
+                      font:bold 17px Arial;line-height:46px;text-align:center;">7</div>
+        </td>
+        <td style="padding-left:14px;vertical-align:top;">
+          <div style="font:bold 17px/1.45 'Segoe UI','Microsoft YaHei',Arial;color:#15233b;">混合ML-Agents与大模型的自适应严肃游戏架构构想</div>
+          <div style="font:italic 12px/1.5 Arial;color:#8a93a6;padding-top:5px;">A Conceptual Framework for a Hybrid ML-Agents LLM Architecture for Adaptive Serious Game Scenarios</div>
+          <div style="font:12px/1.5 Arial;color:#8a93a6;padding-top:7px;">Jakub Zágora、Peter Sýkora、Roberta Hlavata 等 · Atlantis highlights in social sciences, education and humanities/Atlantis Highlights in Social Sciences, Education and Humanities · 2026-10-28</div>
+        </td>
+      </tr></table>
+      
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#f6f8fb;border:1px solid #e8edf3;border-radius:8px;margin-top:12px;">
+        <tr><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方向相关性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">创新与贡献</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●<span style="color:#d7dce3;">○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">3/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">方法严谨性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●<span style="color:#d7dce3;">○○○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">2/5</div></td><td style="width:25%;padding:6px 4px;text-align:center;"><div style="font:11.5px "Microsoft YaHei",Arial;color:#64708a;">实践启发性</div><div style="font-size:13px;padding-top:3px;"><span style="color:#e8832a;letter-spacing:1px;">●●●●<span style="color:#d7dce3;">○</span></span></div><div style="font:bold 12px Arial;color:#33415c;padding-top:2px;">4/5</div></td></tr></table>
+      <div style="font:12px/1.6 Arial;color:#8a93a6;padding-top:7px;">学术价值综合评分：
+        <span style="font:bold 14px 'Segoe UI',Arial;color:#c2410c;">3.2</span> / 5
+        （另：整体相关度 7/10）</div>
+      <div style="margin-top:14px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">中文导读</div>
+        <div style="font:13.5px/1.75 'Microsoft YaHei',Arial;color:#28364c;">文章提出一种模块化概念架构，把ML-Agents作为行为执行层、LLM作为规划与沟通层，用于自适应严肃游戏与AI验证场景，并划分执行、规划、验证与动作翻译等模块。</div>
+      </div>
+      <div style="margin-top:12px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#8a93a6;padding-bottom:4px;">原文摘要 · Abstract</div>
+        <div style="font:12.5px/1.7 Arial;color:#788296;">Serious games tend to be used for training, scenario-based exercises and simulation learning, but their scripted nature limits their adaptability.Existing research explores reinforcement learning agents in simulation environments, LLM-based game agents, and LLM-powered virtual entities for serious games.However, there is still a lack of modular conceptual architecture that integrates ML-Agents as a behavioral execution layer with an LLM-based planning and communication layer for adaptive serious games and AI validation scenarios.This work aims to suggest the concept of a hybrid ML-Agent and LLM architecture, dividing behavioral execution, LLM planning, validation and action translation into individual layers.</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#fff5ec;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#c2410c;padding-bottom:4px;">推荐理由 · 为什么值得读</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">直接处在LLM×严肃游戏的自适应架构结合点，虽为概念框架，但对系统设计有参考价值。</div>
+      </div>
+      
+      <div style="margin-top:12px;background:#eef4ff;border-radius:8px;padding:11px 13px;">
+        <div style="font:bold 12.5px 'Microsoft YaHei',Arial;color:#1d4ed8;padding-bottom:4px;">与你研究的关联思考</div>
+        <div style="font:13.5px/1.7 'Microsoft YaHei',Arial;color:#33415c;">该分层架构可为非遗严肃游戏提供“LLM规划剧情/对话+行为层执行”的设计蓝图，尤其适合需要动态适应学习者或玩家的非遗教育场景。</div>
+      </div>
+      <div style="padding-top:14px;">
+        <a href="https://doi.org/10.2991/978-94-6239-817-7_16" style="display:inline-block;background:#14345c;color:#fff;
+           text-decoration:none;font:bold 12px Arial;padding:10px 15px;border-radius:6px;margin-right:8px;">查看原文</a>
+        <a href="https://www.atlantis-press.com/article/126028553.pdf" style="display:inline-block;border:1px solid #14345c;color:#14345c;
+           text-decoration:none;font:bold 12px Arial;padding:9px 15px;border-radius:6px;">下载 PDF</a>
+      </div>
+    </td></tr>
+  </table>
+</td></tr>
+  <tr><td style="padding:8px 26px 24px;font:11px/1.7 Arial;color:#9aa3b2;">
+    paper-radar 自动归档 · 数据 arXiv + OpenAlex，DeepSeek 翻译、评分并撰写导读，整体相关度 &ge; 7 入选。
+  </td></tr>
+</table></body></html>
